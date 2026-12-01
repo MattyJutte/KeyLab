@@ -1,0 +1,9 @@
+# Local environment files (keep example configuration trackable)
+.env
+.env.*
+!.env.example
+
+# Backend build output
+/backend/backend
+/backend/backend.exe
+/backend/bin/
