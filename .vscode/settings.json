@@ -1,3 +1,25 @@
 {
-    "editor.inlineSuggest.enabled": false
+    "editor.inlineSuggest.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.snippetSuggestions": "bottom",
+    "editor.hover.enabled": "on",
+    "editor.autoIndent": "full",
+    "editor.autoClosingBrackets": "languageDefined",
+    "editor.autoClosingQuotes": "languageDefined",
+    "html.autoClosingTags": true,
+    "svelte.plugin.html.enable": true,
+    "svelte.plugin.html.completions.enable": true,
+    "svelte.plugin.html.tagComplete.enable": true,
+    "svelte.plugin.svelte.completions.enable": true,
+    "svelte.plugin.typescript.completions.enable": true
 }

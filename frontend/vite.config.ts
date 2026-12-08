@@ -1,5 +1,6 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vite'
+import { fileURLToPath, URL } from 'node:url'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -8,4 +9,9 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [svelte()],
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src/lib', import.meta.url)),
+    },
+  },
 })

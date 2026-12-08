@@ -23,6 +23,6 @@
   },
   "dependencies": {
     "@lucide/svelte": "^1.87.0",
-    "svelte-spa-router": "^5.1.1"
+    "sv-router": "^0.20.0"
   }
 }

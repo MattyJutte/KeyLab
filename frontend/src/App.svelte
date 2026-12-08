@@ -1,9 +1,9 @@
 <script lang="ts">
-    import Header from "./lib/components/Header.svelte"
-    let name = "matty";
+    import { Router } from 'sv-router'
+    import './router'
 </script>
 
-<Header/>
+<Router/>
 
 <style>
     

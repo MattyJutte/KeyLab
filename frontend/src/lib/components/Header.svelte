@@ -1,6 +1,5 @@
 <script lang="ts">
     import {SquareTextAlignMiddleCenter} from "@lucide/svelte"
-    let name = "matty";
 </script>
 
 <header id="header">
