@@ -1,7 +1,5 @@
 <script lang='ts'>
+    import Header from '@/components/organisms/Header.svelte'
 </script>
 
-<a class='nav-links' href="/">
-dit is een test
-</a>
-
+<Header/>

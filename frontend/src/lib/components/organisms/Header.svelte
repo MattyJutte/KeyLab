@@ -32,7 +32,7 @@
     #header{
         padding: 0.5rem 0.5rem; margin-top: 0; 
         display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-        border-bottom: 2px solid rgb(211, 211, 211); 
+        border-bottom: 2px solid var(--color-border); 
     }
     #header-div-left{display: flex; align-items: center; background: none;}
     #header-div-right{display: flex; font-size: 1.2rem; gap: 0.5rem 1rem;}
